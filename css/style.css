@@ -136,3 +136,25 @@ header nav ul li a:hover {
   transform: translateY(-9px);
   box-shadow: 0 8px 20px;
 }
+
+.footer {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 20px 50px;
+  text-align: center;
+}
+.footer-contact {
+  margin-bottom: 30px;
+}
+.footer-contact h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.footer-contact p {
+  margin-bottom: 5px;
+}
+.footer-bottom {
+  border-top: 1px solid rgb(255 255 255);
+  padding-top: 15px;
+  font-weight: bold;
+}
