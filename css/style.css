@@ -118,3 +118,21 @@ header nav ul li a:hover {
 .category-sections a:hover {
   color: var(--accent-color);
 }
+.product-sections {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.product-sections:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 8px 20px;
+}
+.category-sections {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.category-sections:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 8px 20px;
+}
