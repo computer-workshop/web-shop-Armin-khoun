@@ -309,6 +309,7 @@ header nav ul li a:hover {
 
 .product-details {
   display: flex;
+
   gap: 40px;
   margin: 50px;
   align-items: center;
@@ -388,4 +389,11 @@ header nav ul li a:hover {
 }
 .product-info label {
   font-weight: bold;
+}
+#quantity {
+  width: 100px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-family: var(--main-font);
 }
