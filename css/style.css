@@ -295,3 +295,106 @@ header nav ul li a:hover {
   background-color: var(--primary-color);
   color: var(--white-color);
 }
+.product-card a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: var(--transition);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.product-card a:hover {
+  color: var(--accent-color);
+}
+
+.product-details {
+  display: flex;
+
+  gap: 40px;
+  margin: 50px;
+  align-items: center;
+}
+.product-image {
+  flex: 1;
+}
+.product-image img {
+  width: 100%;
+  max-width: 500px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+}
+.product-info {
+  flex: 1;
+}
+.product-info h2 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+.product-price {
+  color: var(--accent-color);
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.product-description {
+  margin-bottom: 20px;
+}
+.product-info select {
+  padding: 10px;
+  margin: 10px;
+  border-radius: var(--border-radius);
+}
+.buy-btn {
+  padding: 12px 25px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.buy-btn:hover {
+  background-color: var(--accent-color);
+  transform: translateY(-3px);
+}
+.product-specifications {
+  margin: 50px;
+}
+.product-specifications h2,
+.similar-products h2 {
+  color: var(--primary-color);
+  margin-bottom: 25px;
+}
+.product-specifications table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.product-specifications th,
+.product-specifications td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+.product-specifications th {
+  background-color: var(--secondary-color);
+}
+.similar-products {
+  margin: 50px;
+}
+
+.similar-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+}
+.product-info label {
+  font-weight: bold;
+}
+#quantity {
+  width: 100px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-family: var(--main-font);
+}

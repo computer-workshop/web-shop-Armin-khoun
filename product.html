@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details | Armin Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Armin Store</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="cart.html">🛒 Cart</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <a href="products.html">Products</a>
+      <span>/</span>
+      <span>Men Casual Shoes</span>
+    </nav>
+    <section class="product-details">
+      <div class="product-image">
+        <img src="images/shoe-1.jpg" alt="Men Casual Shoes" />
+      </div>
+      <div class="product-info">
+        <h2>Men Casual Shoes</h2>
+        <p class="product-price">$65</p>
+        <p class="product-description">
+          Comfortable and stylish casual shoes. Perfect for everyday use with
+          high quality materials and modern design.
+        </p>
+        <p><strong>Availability:</strong> In Stock</p>
+        <label for="size">Choose Size</label>
+        <select id="size">
+          <option>40</option>
+          <option>41</option>
+          <option>42</option>
+          <option>43</option>
+          <option>44</option>
+        </select>
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" value="1" min="1" />
+
+        <button type="button" class="buy-btn">Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="product-specifications">
+      <h2>Product Specifications</h2>
+      <table>
+        <tr>
+          <th>Brand</th>
+          <td>Armin Store</td>
+        </tr>
+        <tr>
+          <th>Category</th>
+          <td>Men</td>
+        </tr>
+        <tr>
+          <th>Material</th>
+          <td>Leather</td>
+        </tr>
+        <tr>
+          <th>Color</th>
+          <td>Black</td>
+        </tr>
+        <tr>
+          <th>Sizes</th>
+          <td>40 - 44</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="similar-products">
+      <h2>Similar Products</h2>
+
+      <div class="similar-grid">
+        <div class="product-card">
+          <img src="images/shoe-2.jpg" alt="Women Sneakers" />
+          <h3>Women Sneakers</h3>
+          <p>$75</p>
+          <a href="product.html">View Details</a>
+        </div>
+        <div class="product-card">
+          <img src="images/shoe-3.jpg" alt="Sport Running Shoes" />
+          <h3>Sport Running Shoes</h3>
+          <p>$85</p>
+          <a href="product.html">View Details</a>
+        </div>
+        <div class="product-card">
+          <img src="images/shoe-4.jpg" alt="Men Leather Shoes" />
+          <h3>Men Leather Shoes</h3>
+          <p>$90</p>
+          <a href="product.html">View Details</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
