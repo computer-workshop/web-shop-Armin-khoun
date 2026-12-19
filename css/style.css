@@ -356,6 +356,7 @@ header nav ul li a:hover {
 }
 .buy-btn:hover {
   background-color: var(--accent-color);
+  transform: translateY(-3px);
 }
 .product-specifications {
   margin: 50px;
