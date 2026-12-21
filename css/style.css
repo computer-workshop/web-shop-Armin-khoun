@@ -616,3 +616,79 @@ header nav ul li a:hover {
   background-color: var(--accent-color);
   transform: translateY(-3px);
 }
+.orders-container {
+  text-align: center;
+  padding: 50px;
+}
+.orders-container h2 {
+  color: var(--primary-color);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.orders-container p {
+  color: var(--text-color);
+  font-size: 20px;
+}
+.empty-orders {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 40px;
+  text-align: center;
+  background-color: var(--secondary-color);
+  border-radius: var(--border-radius);
+}
+
+.empty-orders h2 {
+  color: var(--primary-color);
+  font-size: 26px;
+  margin-bottom: 17px;
+}
+
+.empty-orders p {
+  color: var(--text-color);
+  margin-bottom: 28px;
+}
+
+.empty-orders a {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+.empty-orders a:hover {
+  background-color: var(--accent-color);
+  transform: translateY(-5px);
+}
+.orders-table-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: var(--white-color);
+  border-radius: var(--border-radius);
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  border-radius: var(--border-radius);
+}
+
+.orders-table th {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 15px;
+}
+
+.orders-table td {
+  padding: 15px;
+  color: var(--text-color);
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+}
+
+.orders-table tr:hover {
+  background-color: var(--secondary-color);
+}
