@@ -1061,3 +1061,19 @@ body {
   bottom: 0;
   width: 100%;
 }
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .category-container {
+    grid-template-columns: 1fr;
+  }
+}
