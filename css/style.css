@@ -1077,3 +1077,10 @@ body {
     grid-template-columns: 1fr;
   }
 }
+.footer-bottom a {
+  color: white;
+}
+
+.footer-bottom a:hover {
+  color: var(--accent-color);
+}
