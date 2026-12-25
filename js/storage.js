@@ -23,22 +23,21 @@ function updateCartCount() {
   }
 }
 
-function addToCart(product) {
+function addToCart(product, quantity = 1) {
   const cart = getCart();
 
   const existingProduct = cart.find((item) => item.id === product.id);
 
   if (existingProduct) {
-    existingProduct.qty++;
+    existingProduct.qty += quantity;
   } else {
-    product.qty = 1;
+    product.qty = quantity;
     cart.push(product);
   }
 
   saveCart(cart);
   updateCartCount();
 }
-
 document.querySelectorAll(".add-to-cart").forEach((button) => {
   button.addEventListener("click", function () {
     const card = this.closest(".product-card");

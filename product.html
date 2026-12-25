@@ -30,20 +30,23 @@
       <span>/</span>
       <a href="products.html">Products</a>
       <span>/</span>
-      <span>Men Casual Shoes</span>
+      <span id="breadcrumb-name">Men Casual Shoes</span>
     </nav>
     <section class="product-details">
       <div class="product-image">
-        <img src="images/shoe-1.jpg" alt="Men Casual Shoes" />
+        <img id="detail-image" src="images/shoe-1.jpg" alt="Men Casual Shoes" />
       </div>
       <div class="product-info">
-        <h2>Men Casual Shoes</h2>
-        <p class="product-price">$65</p>
-        <p class="product-description">
-          Comfortable and stylish casual shoes. Perfect for everyday use with
-          high quality materials and modern design.
+        <h2 id="detail-name">Men Casual Shoes</h2>
+
+        <p class="product-price" id="detail-price">$65</p>
+
+        <p class="product-description" id="detail-description">
+          Comfortable and stylish casual shoes.
         </p>
+
         <p><strong>Availability:</strong> In Stock</p>
+
         <label for="size">Choose Size</label>
         <select id="size">
           <option>40</option>
@@ -52,6 +55,7 @@
           <option>43</option>
           <option>44</option>
         </select>
+
         <label for="quantity">Quantity</label>
         <input type="number" id="quantity" value="1" min="1" />
 
@@ -68,15 +72,15 @@
         </tr>
         <tr>
           <th>Category</th>
-          <td>Men</td>
+          <td id="detail-category">Men</td>
         </tr>
         <tr>
           <th>Material</th>
-          <td>Leather</td>
+          <td id="detail-material">Leather</td>
         </tr>
         <tr>
           <th>Color</th>
-          <td>Black</td>
+          <td id="detail-color">Black</td>
         </tr>
         <tr>
           <th>Sizes</th>
@@ -89,27 +93,28 @@
       <h2>Similar Products</h2>
 
       <div class="similar-grid">
-        <div class="product-card">
+        <div class="product-card" data-id="2">
           <img src="images/shoe-2.jpg" alt="Women Sneakers" />
           <h3>Women Sneakers</h3>
           <p>$75</p>
-          <a href="product.html">View Details</a>
+          <a href="product.html" class="view-details">View Details</a>
         </div>
-        <div class="product-card">
+        <div class="product-card" data-id="3">
           <img src="images/shoe-3.jpg" alt="Sport Running Shoes" />
           <h3>Sport Running Shoes</h3>
           <p>$85</p>
-          <a href="product.html">View Details</a>
+          <a href="product.html" class="view-details">View Details</a>
         </div>
-        <div class="product-card">
+        <div class="product-card" data-id="4">
           <img src="images/shoe-4.jpg" alt="Men Leather Shoes" />
           <h3>Men Leather Shoes</h3>
           <p>$90</p>
-          <a href="product.html">View Details</a>
+          <a href="product.html" class="view-details">View Details</a>
         </div>
       </div>
     </section>
     <script src="js/menu.js"></script>
     <script src="js/storage.js"></script>
+    <script src="js/product.js" defer></script>
   </body>
 </html>
