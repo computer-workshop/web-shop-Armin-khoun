@@ -31,7 +31,7 @@
     </section>
 
     <section class="orders-table-section">
-      <table class="orders-table">
+      <table class="orders-table" id="orders-table">
         <thead>
           <tr>
             <th>Order ID</th>
@@ -42,40 +42,17 @@
           </tr>
         </thead>
 
-        <tbody>
-          <tr>
-            <td>#1001</td>
-            <td>2026-12-10</td>
-            <td>Men Sneakers</td>
-            <td>$85</td>
-            <td>Delivered</td>
-          </tr>
-
-          <tr>
-            <td>#1002</td>
-            <td>2026-12-12</td>
-            <td>Women Running Shoes</td>
-            <td>$95</td>
-            <td>Processing</td>
-          </tr>
-
-          <tr>
-            <td>#1003</td>
-            <td>2026-12-15</td>
-            <td>Sport Shoes</td>
-            <td>$75</td>
-            <td>Shipped</td>
-          </tr>
-        </tbody>
+        <tbody id="orders-list"></tbody>
       </table>
     </section>
 
-    <section class="empty-orders">
+    <section class="empty-orders" id="orders-empty">
       <h2>No Orders Found</h2>
       <p>You haven't placed any orders yet.</p>
       <a href="products.html">Start Shopping</a>
     </section>
     <script src="js/menu.js"></script>
     <script src="js/storage.js"></script>
+    <script src="js/orders.js"></script>
   </body>
 </html>
