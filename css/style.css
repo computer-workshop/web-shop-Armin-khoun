@@ -1159,3 +1159,48 @@ body {
 .product-card .add-to-cart {
   margin-top: 10px;
 }
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.cart-controls button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  font-size: 20px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.cart-controls button:hover {
+  background-color: var(--accent-color);
+}
+
+.cart-item-info button[data-action="remove"] {
+  padding: 8px 15px;
+  border: none;
+  border-radius: var(--border-radius);
+  background-color: #dc2626;
+  color: var(--white-color);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.cart-item-info button[data-action="remove"]:hover {
+  background-color: #b91c1c;
+}
+
+#cart-empty {
+  text-align: center;
+  color: var(--text-color);
+  font-size: 30px;
+  font-weight: bold;
+  margin: 40px 0;
+}
