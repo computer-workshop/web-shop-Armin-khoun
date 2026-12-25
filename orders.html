@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders | Armin Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Armin Store</h1>
+
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="cart.html"> 🛒 Cart (<span id="cart-count">0</span>) </a>
+          </li>
+          <li><a href="orders.html">Orders</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="orders-container">
+      <h2>My Orders</h2>
+      <p>Here you can view your previous orders.</p>
+    </section>
+
+    <section class="orders-table-section">
+      <table class="orders-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Date</th>
+            <th>Product</th>
+            <th>Total</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>#1001</td>
+            <td>2026-12-10</td>
+            <td>Men Sneakers</td>
+            <td>$85</td>
+            <td>Delivered</td>
+          </tr>
+
+          <tr>
+            <td>#1002</td>
+            <td>2026-12-12</td>
+            <td>Women Running Shoes</td>
+            <td>$95</td>
+            <td>Processing</td>
+          </tr>
+
+          <tr>
+            <td>#1003</td>
+            <td>2026-12-15</td>
+            <td>Sport Shoes</td>
+            <td>$75</td>
+            <td>Shipped</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="empty-orders">
+      <h2>No Orders Found</h2>
+      <p>You haven't placed any orders yet.</p>
+      <a href="products.html">Start Shopping</a>
+    </section>
+    <script src="js/menu.js"></script>
+    <script src="js/storage.js"></script>
+  </body>
+</html>
