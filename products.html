@@ -31,11 +31,7 @@
     </nav>
     <section class="product-tools">
       <div class="search-box">
-        <input
-          type="text"
-          id="search-input"
-          placeholder="Search for products..."
-        />
+        <input type="text" id="search" placeholder="Search for products..." />
       </div>
 
       <div class="filter-buttons">
@@ -162,9 +158,11 @@
           <button class="add-to-cart">Add to Cart</button>
         </div>
       </div>
+      <p id="no-results" style="display: none">No products found!</p>
     </section>
     <script src="js/menu.js"></script>
     <script src="js/storage.js"></script>
     <script src="js/product.js" defer></script>
+    <script src="js/search.js" defer></script>
   </body>
 </html>
